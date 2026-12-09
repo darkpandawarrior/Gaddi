@@ -17,7 +17,6 @@ pluginManagement {
         }
         mavenCentral()
         gradlePluginPortal()
-        maven { url = uri("https://maven.pkg.jetbrains.space/public/p/compose/dev") }
     }
 }
 
@@ -30,7 +29,6 @@ dependencyResolutionManagement {
     repositories {
         google()
         mavenCentral()
-        maven { url = uri("https://maven.pkg.jetbrains.space/public/p/compose/dev") }
         // Node.js distribution for Kotlin/Wasm nodejs() target: resolves org.nodejs:node artifacts.
         ivy {
             name = "Node.js Distributions"
