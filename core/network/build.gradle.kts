@@ -7,7 +7,7 @@ kotlin {
     android {
         namespace = "com.kursi.core.network"
         compileSdk {
-            version = release(37) { minorApiLevel = 1 }
+            version = release(37) { minorApiLevel = 2 }
         }
         minSdk = 26
         withHostTest {}
