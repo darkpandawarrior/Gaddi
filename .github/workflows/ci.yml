@@ -20,6 +20,9 @@ concurrency:
 # moved to ios.yml (path-filtered — macOS runner only runs when iOS-relevant code changes).
 # This workflow is now just the Android assemble smoke-check.
 jobs:
+  ci-guards:
+    uses: darkpandawarrior/kmp-build-logic/.github/workflows/ci-guards.yml@main
+
   # ── Android debug build ────────────────────────────────────────────────────
   android:
     name: Android Debug APK
