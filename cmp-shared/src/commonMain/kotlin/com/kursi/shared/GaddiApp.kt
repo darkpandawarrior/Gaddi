@@ -26,7 +26,6 @@ import com.kursi.core.prefs.AppPrefs
 import com.kursi.core.prefs.DecisionTally
 import com.kursi.designsystem.BrandTokens
 import com.kursi.designsystem.GaddiTheme
-import com.kursi.designsystem.LocalReducedMotion
 import com.kursi.feature.game.DailyChallenge
 import com.kursi.feature.game.DensityLayer
 import com.kursi.feature.game.Difficulty
@@ -67,6 +66,7 @@ import com.kursi.shared.screen.TutorialOfferDialog
 import com.kursi.shared.screen.TutorialScreen
 import com.kursi.shared.strings.GaddiStrings
 import com.kursi.shared.strings.LocalGaddiStrings
+import com.siddharth.kmp.designsystem.LocalReducedMotion
 import com.siddharth.kmp.designsystem.toPngBytes
 import com.siddharth.kmp.feedback.canShareImage
 import com.siddharth.kmp.feedback.shareImage

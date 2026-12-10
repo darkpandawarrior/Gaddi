@@ -59,6 +59,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.kursi.designsystem.shader.feltMaterial
 import com.kursi.engine.Role
+import com.siddharth.kmp.designsystem.LocalReducedMotion
 import kotlin.math.PI
 import kotlin.math.cos
 import kotlin.math.sin

@@ -75,6 +75,9 @@ kotlin {
             implementation(project(":engine"))
             implementation("com.siddharth.kmp:feedback:1.0.0")
             implementation("com.siddharth.kmp:common:1.0.0")
+            // LocalReducedMotion lives in kmp-toolkit's designsystem (this module's own copy is gone).
+            // api: :feature:game and :cmp-shared read it through this module.
+            api("com.siddharth.kmp:designsystem:1.0.0")
         }
         commonTest.dependencies {
             implementation(kotlin("test"))

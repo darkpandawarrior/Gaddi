@@ -13,8 +13,8 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.unit.IntSize
-import com.kursi.designsystem.LocalReducedMotion
 import com.kursi.designsystem.TextureTokens
+import com.siddharth.kmp.designsystem.LocalReducedMotion
 
 /**
  * AAA polish pass for the felt hero surface: subtle animated film grain + a warm bloom lift

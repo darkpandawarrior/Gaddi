@@ -93,6 +93,7 @@ includeBuild("external/kmp-toolkit") {
         substitute(module("com.siddharth.kmp:ai-testing")).using(project(":ai-testing"))
         // Adaptive substrate for core:designsystem — see that module's build.gradle.kts.
         substitute(module("com.siddharth.kmp:designsystem")).using(project(":designsystem"))
+        substitute(module("com.siddharth.kmp:designsystem-ai")).using(project(":designsystem-ai"))
     }
 }
 
