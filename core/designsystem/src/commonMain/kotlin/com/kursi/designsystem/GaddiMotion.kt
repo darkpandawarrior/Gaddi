@@ -3,6 +3,7 @@ package com.kursi.designsystem
 import androidx.compose.animation.core.AnimationSpec
 import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.spring
+import com.siddharth.kmp.designsystem.DesignTokens as ToolkitTokens
 
 /**
  * Named motion vocabulary (spec §7). Tracks reference these tokens, never raw literals. Call sites
@@ -18,8 +19,8 @@ object GaddiMotion {
     /** Weighty dramatic beat (stamp slam, elimination). */
     fun <T> dramatic(): AnimationSpec<T> = spring(dampingRatio = Spring.DampingRatioMediumBouncy, stiffness = Spring.StiffnessLow)
 
-    /** Focus-pull camera push duration (ms). */
-    const val FOCUS_PULL_MS: Int = 420
+    /** Focus-pull camera push duration (ms): kmp-toolkit's slow step, so the two stay one scale. */
+    const val FOCUS_PULL_MS: Int = ToolkitTokens.Motion.SLOW_MS
 
     /** Card deal/flip duration (ms). */
     const val DEAL_MS: Int = 300

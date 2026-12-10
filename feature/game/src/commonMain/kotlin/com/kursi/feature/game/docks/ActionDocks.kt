@@ -25,6 +25,7 @@ import com.kursi.feature.game.*
 import com.kursi.feature.game.coach.*
 import com.kursi.feature.game.overlays.*
 import com.kursi.feature.game.status.*
+import com.siddharth.kmp.designsystem.LocalReducedMotion
 import kursi.core.designsystem.generated.resources.Res
 import kursi.core.designsystem.generated.resources.game_cancel
 import kursi.core.designsystem.generated.resources.game_declare

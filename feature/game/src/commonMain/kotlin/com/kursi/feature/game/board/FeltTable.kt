@@ -26,6 +26,7 @@ import com.kursi.designsystem.shader.feltMaterial
 import com.kursi.engine.*
 import com.kursi.feature.game.*
 import com.kursi.feature.game.overlays.*
+import com.siddharth.kmp.designsystem.LocalReducedMotion
 import kotlin.math.PI
 import kotlin.math.cos
 import kotlin.math.sin

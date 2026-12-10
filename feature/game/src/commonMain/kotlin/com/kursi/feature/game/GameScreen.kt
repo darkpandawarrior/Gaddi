@@ -29,6 +29,7 @@ import com.kursi.feature.game.board.*
 import com.kursi.feature.game.docks.*
 import com.kursi.feature.game.overlays.*
 import com.kursi.feature.game.status.*
+import com.siddharth.kmp.designsystem.LocalReducedMotion
 import kursi.core.designsystem.generated.resources.Res
 import kursi.core.designsystem.generated.resources.a11y_darbar_close
 import kursi.core.designsystem.generated.resources.a11y_darbar_open

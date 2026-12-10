@@ -719,14 +719,6 @@ fun TextStyle.marcellus(): TextStyle = this.copy(fontFamily = LocalGaddiFonts.cu
 @Composable
 fun TextStyle.dmMono(): TextStyle = this.copy(fontFamily = LocalGaddiFonts.current.dmMono)
 
-/**
- * Whether the player has reduced motion on (spec §10). Provided once at the [GameScreen]
- * root from `AppPrefs.reducedMotionFlow`; read by shared juice sites (press feedback, card
- * lift/flip springs) that would otherwise need a `reducedMotion` parameter threaded through
- * every call site. Defaults false so non-game screens/previews keep today's behavior.
- */
-val LocalReducedMotion = staticCompositionLocalOf { false }
-
 // ─────────────────────────── Material3 dark scheme (deco palette) ─────────────
 
 private val GaddiDecoColorScheme =
