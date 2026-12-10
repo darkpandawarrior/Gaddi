@@ -48,7 +48,7 @@ subprojects {
     }
 }
 
-// CVE fix: ws < 8.21.0 is a high-severity memory-exhaustion DoS. It arrives transitively through
+// CVE fix: ws < 8.23.0 is a high-severity memory-exhaustion DoS. It arrives transitively through
 // Ktor's wasm client, whose generated package.json pins `"ws": "8.20.1"` *exactly* — so editing
 // kotlin-js-store/wasm/yarn.lock by hand cannot hold: the lock key is the requested descriptor, and
 // yarn re-resolves 8.20.1 the moment the two disagree. A Yarn resolution is the only lever.
@@ -59,8 +59,8 @@ subprojects {
 //
 // The generated build/wasm/package.json is what carries `resolutions` — if it is stale it keeps an
 // empty map and the resolution looks broken when it is not. Verify the fix at the artefact, not the
-// exit code: `resolutions` in build/wasm/package.json, `version "8.21.0"` in the lock, and the
+// exit code: `resolutions` in build/wasm/package.json, `version "8.23.0"` in the lock, and the
 // version in build/wasm/node_modules/ws/package.json.
 plugins.withType<org.jetbrains.kotlin.gradle.targets.wasm.yarn.WasmYarnPlugin> {
-    the<org.jetbrains.kotlin.gradle.targets.wasm.yarn.WasmYarnRootExtension>().resolution("ws", "8.21.0")
+    the<org.jetbrains.kotlin.gradle.targets.wasm.yarn.WasmYarnRootExtension>().resolution("ws", "8.23.0")
 }
