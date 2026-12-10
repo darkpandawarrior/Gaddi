@@ -25,6 +25,10 @@ on:
         type: choice
         options: [none, milestone]
         default: none
+      production_rollout:
+        description: "Play production staged-rollout fraction (used when android_rung is production)"
+        type: string
+        default: "0.10"
 
 permissions:
   contents: write
