@@ -1,7 +1,7 @@
 [versions]
 agp = "9.6.0-alpha08"
 kotlin = "2.5.0"
-detekt = "2.0.0-alpha.7"
+detekt = "2.0.0-alpha.8"
 ktlint = "15.0.0"
 compose-multiplatform = "1.13.0"
 kotlinx-coroutines = "1.11.0"
